@@ -13,16 +13,16 @@ Junteng Liu is a first-year PhD candidate at HKUST NLP Group. He graduated from 
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024-Present)
-- **B.Eng.**, Shanghai Jiao Tong University (2020-2024)
+- **Ph.D. in Computer Science (2024-Present)** at Hong Kong University of Science and Technology
+- **B.Eng. (2020-2024)** at Shanghai Jiao Tong University
 
 His PhD supervisor is Professor Junxian He, a professor at the HKUST NLP Group who previously advised him during his undergraduate studies at SJTU. The HKUST NLP Group is a research group at Hong Kong University of Science and Technology led by Professor Junxian He, focusing on natural language processing research.
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX (February 2025 - Present)
-- **Research Intern**, Tencent WXG (June 2024 - September 2024) — Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab (June 2023 - December 2023) — Advisor: Prof. Yu Cheng
+- **Research Intern** at MINIMAX (February 2025 - Present)
+- **Research Intern** at Tencent WXG (June 2024 - September 2024) — Advisor: Zifei Shan
+- **Research Intern** at Shanghai AI Lab (June 2023 - December 2023) — Advisor: Prof. Yu Cheng
 
 ## Research Interests
 
